@@ -511,7 +511,7 @@ export default function IdCardGeneratorPage() {
               <div className="w-[270px] h-[430px] rounded-2xl bg-white shadow-2xl border border-gray-200 overflow-hidden flex flex-col justify-between relative select-none">
                 <div>
                   {/* Top Header */}
-                  <div className="bg-[#0a313d] px-3 py-3 text-center border-b-[4px] border-[#b8860b]">
+                  <div className="bg-[#0a313d] px-3 py-2.5 text-center border-b-[4px] border-[#b8860b]">
                     <p className="text-[11px] font-black text-white tracking-wider">
                       IDENTITY &amp; VERIFICATION
                     </p>
@@ -521,7 +521,7 @@ export default function IdCardGeneratorPage() {
                   </div>
 
                   {/* Info Card */}
-                  <div className="mx-4 mt-5 bg-[#f4f9fa] border border-teal-100 rounded-xl p-3 space-y-2 text-[10px]">
+                  <div className="mx-4 mt-3 bg-[#f4f9fa] border border-teal-100 rounded-xl p-2.5 space-y-1.5 text-[10px]">
                     <div className="flex justify-between">
                       <span className="text-gray-500 font-semibold">ID Number:</span>
                       <span className="font-mono font-bold text-gray-900">
@@ -545,11 +545,11 @@ export default function IdCardGeneratorPage() {
                   </div>
 
                   {/* Terms */}
-                  <div className="mx-4 mt-4">
-                    <p className="text-[9.5px] font-extrabold text-[#0f4a5c] uppercase tracking-wider mb-1.5">
+                  <div className="mx-4 mt-3">
+                    <p className="text-[9px] font-extrabold text-[#0f4a5c] uppercase tracking-wider mb-1">
                       Terms &amp; Conditions
                     </p>
-                    <ul className="text-[8.5px] text-gray-600 space-y-1 leading-relaxed">
+                    <ul className="text-[8px] text-gray-600 space-y-0.5 leading-snug">
                       <li>1. This card is the property of Care Plus Foundation Trust and is non-transferable.</li>
                       <li>2. The holder is authorized to represent the Trust strictly within their assigned role.</li>
                       <li>3. If found, please return to the registered office address below.</li>
@@ -557,14 +557,14 @@ export default function IdCardGeneratorPage() {
                   </div>
 
                   {/* Office */}
-                  <div className="mx-4 mt-4 pt-3 border-t border-amber-300/60 text-center">
-                    <p className="text-[9px] font-extrabold text-[#0f4a5c] uppercase">
+                  <div className="mx-4 mt-2.5 pt-2 border-t border-amber-300/60 text-center">
+                    <p className="text-[8.5px] font-extrabold text-[#0f4a5c] uppercase">
                       Registered Office
                     </p>
-                    <p className="text-[8.5px] text-gray-600 mt-0.5">
+                    <p className="text-[8px] text-gray-600 mt-0.5">
                       B-6, First Floor, Kalkaji, New Delhi - 110019
                     </p>
-                    <p className="text-[8.5px] text-gray-600">
+                    <p className="text-[8px] text-gray-600">
                       Email: careplusfoundation19@gmail.com
                     </p>
                   </div>
@@ -572,15 +572,15 @@ export default function IdCardGeneratorPage() {
 
                 <div>
                   {/* Signature */}
-                  <div className="text-center mb-3">
+                  <div className="text-center mb-2">
                     <div className="w-28 border-t border-gray-400 mx-auto pt-1">
-                      <p className="text-[9px] font-bold text-[#0f4a5c]">Authorized Signatory</p>
+                      <p className="text-[8.5px] font-bold text-[#0f4a5c]">Authorized Signatory</p>
                     </div>
                   </div>
 
                   {/* Bottom Strip */}
-                  <div className="bg-[#0f4a5c] text-center py-2 px-2">
-                    <p className="text-[8px] font-bold text-white tracking-wider">
+                  <div className="bg-[#0f4a5c] text-center py-1.5 px-2">
+                    <p className="text-[7.5px] font-bold text-white tracking-wider">
                       REG NO: 2026/10/IV/1162 | 80G CERTIFIED
                     </p>
                   </div>

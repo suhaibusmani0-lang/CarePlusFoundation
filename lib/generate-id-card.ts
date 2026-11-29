@@ -279,11 +279,11 @@ export async function generateIdCardPdf(
   doc.text('CARE PLUS FOUNDATION TRUST', backX + cardW / 2, startY + 10.2, { align: 'center' });
 
   // Details Block on Back
-  let bY = startY + 19;
+  let bY = startY + 17;
   doc.setFillColor(...lightBg);
   doc.setDrawColor(220, 230, 235);
   doc.setLineWidth(0.25);
-  doc.roundedRect(backX + 4, bY, cardW - 8, 22, 1.5, 1.5, 'FD');
+  doc.roundedRect(backX + 4, bY, cardW - 8, 19.5, 1.5, 1.5, 'FD');
 
   const backRows = [
     { label: 'ID Number:', value: data.idNumber || 'CPF-001' },
@@ -292,38 +292,38 @@ export async function generateIdCardPdf(
     { label: 'Valid Upto:', value: data.validUpto || 'Dec 2027' },
   ];
 
-  let rY = bY + 4.8;
+  let rY = bY + 4.3;
   backRows.forEach((row) => {
     doc.setFont('helvetica', 'bold');
-    doc.setFontSize(5.6);
+    doc.setFontSize(5.5);
     doc.setTextColor(...mutedGray);
     doc.text(row.label, backX + 6.5, rY);
 
     doc.setFont('helvetica', 'bold');
     doc.setTextColor(...darkGray);
     doc.text(row.value, backX + cardW - 6.5, rY, { align: 'right' });
-    rY += 4.6;
+    rY += 4.2;
   });
 
   // Terms & Instructions
-  bY += 26;
+  bY = startY + 40;
   doc.setFont('helvetica', 'bold');
-  doc.setFontSize(5.8);
+  doc.setFontSize(5.6);
   doc.setTextColor(...teal);
   doc.text('TERMS & CONDITIONS', backX + 4, bY);
 
   doc.setFont('helvetica', 'normal');
-  doc.setFontSize(5.2);
+  doc.setFontSize(5);
   doc.setTextColor(...darkGray);
   const termsText =
     '1. This card is the property of Care Plus Foundation Trust and is non-transferable.\n' +
     '2. The holder is authorized to represent the Trust strictly within their assigned role.\n' +
     '3. If found, please return to the registered office address below.';
   const splitTerms = doc.splitTextToSize(termsText, cardW - 8);
-  doc.text(splitTerms, backX + 4, bY + 3.8);
+  doc.text(splitTerms, backX + 4, bY + 3.4);
 
   // Registered Office Box
-  bY += 18.5;
+  bY = startY + 57.5;
   doc.setDrawColor(...gold);
   doc.setLineWidth(0.25);
   doc.line(backX + 4, bY, backX + cardW - 4, bY);
