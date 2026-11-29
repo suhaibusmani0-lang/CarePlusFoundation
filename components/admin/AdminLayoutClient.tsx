@@ -11,6 +11,7 @@ import {
   Image as ImageIcon, 
   LogOut,
   GraduationCap,
+  CreditCard,
   Menu,
   X
 } from "lucide-react";
@@ -27,6 +28,7 @@ export default function AdminLayoutClient({ children }: { children: React.ReactN
     { name: "Dashboard", href: "/admin", icon: LayoutDashboard },
     { name: "Donations", href: "/admin/donations", icon: Heart },
     { name: "Scholarships", href: "/admin/scholarships", icon: GraduationCap },
+    { name: "ID Card Generator", href: "/admin/id-card", icon: CreditCard },
     { name: "Blogs", href: "/admin/blogs", icon: FileText },
     { name: "Gallery", href: "/admin/gallery", icon: ImageIcon },
   ];
